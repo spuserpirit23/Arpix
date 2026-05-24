@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+*.egg-info/
+
+# AI Models (too large for git)
+yolov8n.pt
+pose_landmarker_lite.task
+*.task
+*.pt
+
+# sentence-transformers cache
+.cache/
+
+# Ghost images (generated, not source)
+poses/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Flutter
+arpix/build/
+arpix/.dart_tool/
+arpix/.flutter-plugins
+arpix/.flutter-plugins-dependencies
+arpix/*.g.dart
+arpix/android/.gradle/
+arpix/android/local.properties
+arpix/android/app/debug.keystore
+
+# Logs
+*.log
